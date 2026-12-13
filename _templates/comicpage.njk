@@ -10,8 +10,8 @@ pagination:
 eleventyComputed:
  default: "{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"
  defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous[comic_data.pageDefault].url }}"
- defaultTwo: "{{ comic_data.url.page }}{{ [pagination.pageNumber - 2] | assumed(comic_data.pageDefault) }}"
- defaultThree: "{{ comic_data.url.page }}{{ [pagination.pageNumber - 3] | assumed(comic_data.pageDefault) }}"
+ defaultTwo: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 2][comic_data.pageDefault].url }}"
+ defaultThree: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 3][comic_data.pageDefault].url }}"
  defaultNext: "{{ comic_data.url.page }}{{ pagination.page.next[comic_data.pageDefault].url }}"
 ---
 {% set p = pagination %}{% set pn = p.pageNumber %}
