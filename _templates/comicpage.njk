@@ -9,10 +9,10 @@ pagination:
  alias: comicPage 
 eleventyComputed:
  default: "{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"
- defaultOne: "{{ comic_data.url.page }}{{ [pagination.pageNumber - 1] | assumed(comic_data.pageDefault) }}"
+ defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous[comic_data.pageDefault].url }}"
  defaultTwo: "{{ comic_data.url.page }}{{ [pagination.pageNumber - 2] | assumed(comic_data.pageDefault) }}"
  defaultThree: "{{ comic_data.url.page }}{{ [pagination.pageNumber - 3] | assumed(comic_data.pageDefault) }}"
- defaultNext: "{{ comic_data.url.page }}{{ [pagination.pageNumber + 1] | assumed(comic_data.pageDefault) }}"
+ defaultNext: "{{ comic_data.url.page }}{{ pagination.page.next[comic_data.pageDefault].url }}"
 ---
 {% set p = pagination %}{% set pn = p.pageNumber %}
 {% set comb = comic_data.url.page %}
@@ -34,7 +34,7 @@ eleventyComputed:
 		              <img src="{{ comb + comicPage.sticker.url }}" id="sticker" class="untouchable off " alt="sticker layer">
                 </div>
 
-                <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"></a>
+                <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
 		            <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="rightpage" class="white bg page dynamicles ani" alt="right page"  src="{{  comic_data.url.page  }}{{  comicPage.rightPage[comic_data.pageDefault].url  }}"></img></a>
 
 		          </div>
