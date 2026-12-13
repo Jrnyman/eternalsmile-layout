@@ -1,0 +1,23 @@
+#rightpage {display: none;}
+#comic-rail > a::last-of-type {display: none;}
+/*=============Double Page stuff START ===================*/
+body.actual.double * main::after {
+  content: "";
+  display: block;
+  aspect-ratio: {{ comicWidth }}/{{ comicHeight }};
+  max-width: 800px;
+  }
+
+body.double * #comic-viewport {
+  position: absolute;
+  overflow-x: scroll;
+  cursor: grab;
+}
+
+body.double * #rightpage {
+   display: initial;
+   animation: spreadintro 1.7s ease-in-out;
+}
+
+body.double * #comic-viewport.active {cursor: grabbing;}
+/*=============Double Page stuff END ===================*/

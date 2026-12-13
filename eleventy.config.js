@@ -13,6 +13,7 @@ module.exports = async function (eleventyConfig) {
 	eleventyConfig.ignores.add(".trash");
 	eleventyConfig.ignores.add("readme.md");
 	eleventyConfig.ignores.add(".assets/metacontent/pfps");
+	eleventyConfig.ignores.add(".assets/njk/");
 
 	eleventyConfig.addFilter("r", function(value){
 		let a = String(value)
