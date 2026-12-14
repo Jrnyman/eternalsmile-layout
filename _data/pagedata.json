@@ -271,60 +271,6 @@
 
 	{
 	"name": "page16", "date": "11/22/33", "time": "10:30 AM", "article": "16a.html", "flags": "", "pageRatio": "v2",   
-	"sticker": 	{"url": "16s.png", 	"behind": false},
-	"bw": 		{"url": "16r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
-	"color": 	{"url": "16c.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"sketch": 	{"url": "old/16s.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"thumb": 	{"url": "old/16t.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"rightPage": {
-		"bw": 		{"url": null},
-		"color": 	{"url": null},
-		"sketch":	{"url": null},
-		"thumb":	{"url": null}
-	},
-	"alts": {
-		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
-	}
-	},
-
-	{
-	"name": "page17", "date": "11/22/33", "time": "10:30 AM", "article": "17a.html", "flags": "", "pageRatio": "v2",   
-	"sticker": 	{"url": "17s.png", 	"behind": false},
-	"bw": 		{"url": "17r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
-	"color": 	{"url": "17c.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"sketch": 	{"url": "old/17s.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"thumb": 	{"url": "old/17t.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"rightPage": {
-		"bw": 		{"url": null},
-		"color": 	{"url": null},
-		"sketch":	{"url": null},
-		"thumb":	{"url": null}
-	},
-	"alts": {
-		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
-	}
-	},
-
-	{
-	"name": "page18", "date": "11/22/33", "time": "10:30 AM", "article": "18a.html", "flags": "", "pageRatio": "v2",   
-	"sticker": 	{"url": "18s.png", 	"behind": false},
-	"bw": 		{"url": "18r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
-	"color": 	{"url": "18c.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"sketch": 	{"url": "old/18s.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"thumb": 	{"url": "old/18t.png",	"date": "11/22/33",	"time": "10:30 AM"},
-	"rightPage": {
-		"bw": 		{"url": null},
-		"color": 	{"url": null},
-		"sketch":	{"url": null},
-		"thumb":	{"url": null}
-	},
-	"alts": {
-		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
-	}
-	},
-
-	{
-	"name": "page19", "date": "11/22/33", "time": "10:30 AM", "article": "19a.html", "flags": "", "pageRatio": "v2",   
 	"sticker": 	{"url": "19s.png", 	"behind": false},
 	"bw": 		{"url": "19r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "19c.png",	"date": "11/22/33",	"time": "10:30 AM"},
@@ -342,7 +288,7 @@
 	},
 
 	{
-	"name": "page20", "date": "11/22/33", "time": "10:30 AM", "article": "20a.html", "flags": "", "pageRatio": "v2",   
+	"name": "page17", "date": "11/22/33", "time": "10:30 AM", "article": "17a.html", "flags": "", "pageRatio": "v2",   
 	"sticker": 	{"url": "20s.png", 	"behind": false},
 	"bw": 		{"url": "20r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "20c.png",	"date": "11/22/33",	"time": "10:30 AM"},
@@ -360,7 +306,7 @@
 	},
 
 	{
-	"name": "page21", "date": "11/22/33", "time": "10:30 AM", "article": "21a.html", "flags": "", "pageRatio": "v2",   
+	"name": "page18", "date": "11/22/33", "time": "10:30 AM", "article": "18a.html", "flags": "", "pageRatio": "v2",   
 	"sticker": 	{"url": "21s.png", 	"behind": false},
 	"bw": 		{"url": "21r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "21c.png",	"date": "11/22/33",	"time": "10:30 AM"},
@@ -378,7 +324,7 @@
 	},
 
 	{
-	"name": "page22", "date": "11/22/33", "time": "10:30 AM", "article": "22a.html", "flags": "", "pageRatio": "v2",   
+	"name": "page19", "date": "11/22/33", "time": "10:30 AM", "article": "19a.html", "flags": "", "pageRatio": "v2",   
 	"sticker": 	{"url": "22s.png", 	"behind": false},
 	"bw": 		{"url": "22r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "22c.png",	"date": "11/22/33",	"time": "10:30 AM"},
@@ -396,12 +342,66 @@
 	},
 
 	{
-	"name": "page23", "date": "11/22/33", "time": "10:30 AM", "article": "23a.html", "flags": "", "pageRatio": "v2",   
+	"name": "page20", "date": "11/22/33", "time": "10:30 AM", "article": "20a.html", "flags": "", "pageRatio": "v2",   
 	"sticker": 	{"url": "23s.png", 	"behind": false},
 	"bw": 		{"url": "23r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "23c.png",	"date": "11/22/33",	"time": "10:30 AM"},
 	"sketch": 	{"url": "old/23s.png",	"date": "11/22/33",	"time": "10:30 AM"},
 	"thumb": 	{"url": "old/23t.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"rightPage": {
+		"bw": 		{"url": null},
+		"color": 	{"url": null},
+		"sketch":	{"url": null},
+		"thumb":	{"url": null}
+	},
+	"alts": {
+		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
+	}
+	},
+
+	{
+	"name": "page21", "date": "11/22/33", "time": "10:30 AM", "article": "21a.html", "flags": "", "pageRatio": "v2",   
+	"sticker": 	{"url": "24s.png", 	"behind": false},
+	"bw": 		{"url": "24r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
+	"color": 	{"url": "24c.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"sketch": 	{"url": "old/24s.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"thumb": 	{"url": "old/24t.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"rightPage": {
+		"bw": 		{"url": null},
+		"color": 	{"url": null},
+		"sketch":	{"url": null},
+		"thumb":	{"url": null}
+	},
+	"alts": {
+		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
+	}
+	},
+
+	{
+	"name": "page22", "date": "11/22/33", "time": "10:30 AM", "article": "22a.html", "flags": "", "pageRatio": "v2",   
+	"sticker": 	{"url": "25s.png", 	"behind": false},
+	"bw": 		{"url": "25r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
+	"color": 	{"url": "25c.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"sketch": 	{"url": "old/25s.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"thumb": 	{"url": "old/25t.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"rightPage": {
+		"bw": 		{"url": null},
+		"color": 	{"url": null},
+		"sketch":	{"url": null},
+		"thumb":	{"url": null}
+	},
+	"alts": {
+		"cfw1": {"url": "null", 	"date": "null",		"time": "null"}
+	}
+	},
+
+	{
+	"name": "page23", "date": "11/22/33", "time": "10:30 AM", "article": "23a.html", "flags": "", "pageRatio": "v2",   
+	"sticker": 	{"url": "26s.png", 	"behind": false},
+	"bw": 		{"url": "26r.png", 	"date": "11/22/33", 	"time": "10:30 AM"},
+	"color": 	{"url": "26c.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"sketch": 	{"url": "old/26s.png",	"date": "11/22/33",	"time": "10:30 AM"},
+	"thumb": 	{"url": "old/26t.png",	"date": "11/22/33",	"time": "10:30 AM"},
 	"rightPage": {
 		"bw": 		{"url": null},
 		"color": 	{"url": null},
