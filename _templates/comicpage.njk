@@ -3,10 +3,12 @@ scripts: <script src=".assets/js/pulldown.js"></script><script src=".assets/js/g
 permalink: .assets/pagetray/{{ comicPage.name | slugify }}.html
 root: ../../
 tag: page
+tags: pageCollection
 pagination: 
  data: pagedata 
  size: 1
  alias: comicPage 
+ addAllPagesToCollections: true
 eleventyComputed:
  default: "{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"
  defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous[comic_data.pageDefault].url }}"
