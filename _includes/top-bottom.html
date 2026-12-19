@@ -35,9 +35,9 @@
 			</span>
 		</div>
         <a href="{{ comic_data.index }}">archive</a>
-        <a href="{{ collections.pageCollection.first.url }}">first page</a>
+        <a href="{{ collections.pageCollection.first.url | remove_first: "/"  }}">first page</a>
         <a href="{{ comic_data.index }}" class="hosted">latest page</a>
-        <a href="{{ collections.pageCollection.last.url }}" class="local">last page</a>
+        <a href="{{ collections.pageCollection.last.url | remove_first: "/"  }}" class="local">last page</a>
         <a href="{{ comic_data.index }}" class="hosted">scroll view</a>
 	<a target="_blank" rel="noopener noreferrer"href="https://ko-fi.com/dekuuskrb" class="local">support</a>
     </nav>
