@@ -1,3 +1,4 @@
+
 #rightpage {display: none;}
 #comic-rail > a:last-of-type {display: none;}
 /*=============Double Page stuff START ===================*/
@@ -36,6 +37,11 @@ body.double * #comic-viewport.active {cursor: grabbing;}
   flex-direction: row;
   gap: 4px;
   margin: auto;
+}
+body.v1 * #comic-rail {width: var(--v1comicWidth);}
+body.v1 * #comic-rail > a {
+  max-width: var(--v1comicWidth);
+  aspect-ratio: 4/7;
 }
 #comic-rail > a {
   flex: none;
