@@ -41,7 +41,7 @@ layout:
 	  <div>
 	    <ul>
 	      {% for item in characterData %}
-	      <li><a href="{{ comic_data.url.dir }}{{ item.name }}.html">{{ forloop.index }}</a></li>
+	      <li><a target="_top" href="{{ comic_data.url.dir }}{{ item.name | slugify }}.html">{{ item.name }}</a></li>
 	      {% endfor %}
 	    </ul>
 	  </div>

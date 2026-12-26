@@ -10,15 +10,15 @@ pagination:
  alias: comicPage
  addAllPagesToCollections: true
 eleventyComputed:
- default: "{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"
- defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous[comic_data.pageDefault].url }}"
- defaultTwo: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 2][comic_data.pageDefault].url }}"
- defaultThree: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 3][comic_data.pageDefault].url }}"
- defaultNext: "{{ comic_data.url.page }}{{ pagination.page.next[comic_data.pageDefault].url }}"
+ default: "{{ comic_data.url.page }}{{ comicPage.bw.url }}"
+ defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous.bw.url }}"
+ defaultTwo: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 2].bw.url }}"
+ defaultThree: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 3].bw.url }}"
+ defaultNext: "{{ comic_data.url.page }}{{ pagination.page.next.bw.url }}"
 ---
 {% set p = pagination %}{% set pn = p.pageNumber %}
 {% set comb = comic_data.url.page %}
-{% set chosen = comicPage[comic_data.pageDefault] %}
+{% set chosen = comicPage.bw %}
 <hr class="main splitter rounder dynamicles white bg">
 
         <main style="margin: auto; background-color: rgba(255, 255, 255, 0);">
@@ -37,7 +37,7 @@ eleventyComputed:
                 </div>
 
                 <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
-		            <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="rightpage" class="white bg page dynamicles ani" alt="right page"  src="{{  comic_data.url.page  }}{{  comicPage.rightPage[comic_data.pageDefault].url  }}"></img></a>
+		            <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="rightpage" class="white bg page dynamicles ani" alt="right page"  src="{{  comic_data.url.page  }}{{  comicPage.rightPage.bw.url  }}"></img></a>
 
 		          </div>
 		        </div>
@@ -81,9 +81,6 @@ eleventyComputed:
 	</a>
 
    		<article class="under" style="padding-top:20px">
-			<!-- {% include '../.assets/extra/cfw/no86.njk' %} -->
-			<!--{% include '../.assets/extra/chapter4plot.njk' %}
-			{% include '../.assets/extra/table-demo.njk' %}-->
 		</article>
 
 		<div id="catch-up"></div>
