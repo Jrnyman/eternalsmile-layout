@@ -39,5 +39,5 @@ document.addEventListener('DOMContentLoaded', function() {
 		pageget.style.translate = '0';
 	}
 	}, { threshold: [0] });
-	observermaybe.observe(checkpoint);
+	// observermaybe.observe(checkpoint);
 })

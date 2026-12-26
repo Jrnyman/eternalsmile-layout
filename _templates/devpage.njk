@@ -1,0 +1,98 @@
+---
+scripts: <script src=".assets/js/pulldown.js"></script><script src=".assets/js/grabandmove.js"></script>
+permalink: .assets/pagetray/{{ comicPage.name | slugify }}.html
+root: ../../
+tag: page
+tags: pageCollection
+pagination:
+ data: characterData
+ size: 1
+ alias: comicPage
+ addAllPagesToCollections: true
+eleventyComputed:
+ default: "{{ comic_data.url.page }}{{ comicPage[comic_data.pageDefault].url }}"
+ defaultOne: "{{ comic_data.url.page }}{{ pagination.page.previous[comic_data.pageDefault].url }}"
+ defaultTwo: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 2][comic_data.pageDefault].url }}"
+ defaultThree: "{{ comic_data.url.page }}{{ pagination.pages[pagination.pageNumber - 3][comic_data.pageDefault].url }}"
+ defaultNext: "{{ comic_data.url.page }}{{ pagination.page.next[comic_data.pageDefault].url }}"
+---
+{% set p = pagination %}{% set pn = p.pageNumber %}
+{% set comb = comic_data.url.page %}
+{% set chosen = comicPage[comic_data.pageDefault] %}
+<hr class="main splitter rounder dynamicles white bg">
+
+        <main style="margin: auto; background-color: rgba(255, 255, 255, 0);">
+            <nav id="behindContent">
+		          <a href="{{ p.hrefs[pn - 3] | r }}#start"><img id="back3" class="white bg page bgpage dynamicles ani{% if pn < 3 %} off{% endif %}"  src="{{ defaultThree }}" alt="back 3"></a>
+		          <a href="{{ p.hrefs[pn - 2] | r }}#start"><img id="back2" class="white bg page bgpage dynamicles ani{% if pn < 2 %} off{% endif %}"  src="{{ defaultTwo }}" alt="back 2"></a>
+		          <a href="{{ p.hrefs[pn - 1] | r }}#start"><img id="back1" class="white bg page bgpage dynamicles ani{% if pn < 1 %} off{% endif %}"  src="{{ defaultOne }}" alt="back 1"></a>
+
+		          <a href="{{ p.href.next | r }}#start"><img id="nextpage" class="white bg page bgpage dynamicles ani{% if not p.href.next %} off{% endif %}" alt="next page" src="{{ defaultNext }}#start"></a>
+            </nav>
+		        <div id="comic-viewport">
+		          <div id="comic-rail" class="flex row">
+                <div class="off" id="page-sticker" style="z-index: 2; margin: auto; display: flex; justify-content: center;">
+		              <a href="{{ pagination.href.next | r }}"><img id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
+		              <img src="{{ comb + comicPage.sticker.url }}" id="sticker" class="untouchable off " alt="sticker layer">
+                </div>
+
+                <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
+		            <a draggable="false" href="{{ pagination.href.next | r }}"><img draggable='false' id="rightpage" class="white bg page dynamicles ani" alt="right page"  src="{{  comic_data.url.page  }}{{  comicPage.rightPage[comic_data.pageDefault].url  }}"></img></a>
+
+		          </div>
+		        </div>
+        </main>
+
+	<nav id="underpage" class="horizontalList mobile" style="padding:2%; margin-bottom: 3%;">
+		<div id="navside" class="horizontalList" style="padding-top: 2px;">
+			<a class="local" href="{{ pagination.href.first | replace(r/^\//, "") }}" style="filter: drop-shadow(-4vw 1.5vw rgba(var(--white), 0.3)); max-width: 120px; margin-left: 10px;">
+				<div class="arrow nav clippy white bg icon dynamicles flip" ></div>
+			</a>
+			<a href=".{{ pagination.href.previous }}" class="arrow nav clippy white bg flip icon dynamicles" ></a>
+			<a href=".{{ pagination.href.next }}" class="arrow nav clippy white bg icon dynamicles"></a>
+			<a class="local" href="{{ pagination.href.last | replace(r/^\//, "") }}" style="filter: drop-shadow(4vw 1.5vw rgba(var(--white), 0.3)); max-width: 120px; margin-right: 10px;">
+				<div class="arrow nav clippy white bg icon dynamicles" ></div>
+			</a>
+		</div>
+		<div id="bookmarkside" class="horizontalList" >
+			<a href="comic.html" class="nav icon bookmark ani white bg dynamicles clippy save mobile"></a>
+			<a href="comic.html" class="nav icon bookmark ani white bg dynamicles clippy load mobile"></a>
+		</div>
+	</nav>
+    </div>
+    <hr class="splitter secondary rounder dynamicles" style="max-width:1040px; width:95%">
+	<nav class="flexify center divided" style="font-size: 18px;">
+		<span id="pageSelect" class="light grey text" style="display:flex;">
+			<select name="versionselect" style="height:25px; align-self:center;text-transform:uppercase;" onchange="document.getElementById('currentpage').src = this.value">
+				<option value="{{ comb + comicPage.bw.url }}">ORIGINAL</option>
+				<optgroup label="PROGRESS">
+					<option value="{{ comb + comicPage.sketch.url }}">SKETCH</option>
+					<option value="{{ comb + comicPage.thumb.url }}">THUMBNAIL</option>
+				</optgroup>
+				<optgroup label="OLD">
+					<option value=".assets/pagetray/50.png">"NO. 42" (12/16/24)</option>
+				</optgroup>
+			</select>
+		</span>
+	    <span class="fancyText secondary text">{{ comicPage.date }}, {{ comicPage.time }}</span>
+	</nav>
+	<a href="comic.html" class="grey bg fancyText center flexify main cascade flexify rounder dynamicles hosted" style="text-transform:uppercase; margin-top:10px">
+			<span>&#11088;</span><span>&#11088;</span><span>&#11088;</span><span>&#11088;</span><span>&#11088;</span>
+	</a>
+
+   		<article class="under" style="padding-top:20px">
+			<!-- {% include '../.assets/extra/cfw/no86.njk' %} -->
+			<!--{% include '../.assets/extra/chapter4plot.njk' %}
+			{% include '../.assets/extra/table-demo.njk' %}-->
+		</article>
+
+		<div id="catch-up"></div>
+		<div class="flexify not row center hosted" style="padding-top: 20px; padding-bottom:30px;">
+			<a class="center" href="comic.html">
+				<img src=".assets/metacontent/icons/airtalk.svg">
+			</a>
+			<h1 class="center" style="font-size:35px;">comments:</h1>
+		</div>
+		<div id="dummythang" style="height:500px;"></div>
+		  <!--TODO - Add functionality for 2 page spread-->
+		  <!--TODO - Make the stickers compatible with the new aspect ratio-->
