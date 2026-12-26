@@ -63,7 +63,7 @@ eleventyComputed:
     <hr class="splitter secondary rounder dynamicles" style="max-width:1040px; width:95%">
 	<nav class="flexify center divided" style="font-size: 18px;">
 		<span id="pageSelect" class="light grey text" style="display:flex;">
-			<select name="versionselect" style="height:25px; align-self:center;text-transform:uppercase;" onchange="document.getElementById('currentpage').src = this.value">
+			<select name="versionselect" style="height:25px; align-self:center;text-transform:uppercase;" onchange="document.getElementById('currentpage').src = this.value; document.getElementById('rightpage').src = this.value">
 				<option value="{{ comb + comicPage.bw.url }}">ORIGINAL</option>
 				<optgroup label="PROGRESS">
 					<option value="{{ comb + comicPage.sketch.url }}">SKETCH</option>
