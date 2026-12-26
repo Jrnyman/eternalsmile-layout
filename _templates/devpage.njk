@@ -32,7 +32,7 @@ eleventyComputed:
 		        <div id="comic-viewport">
 		          <div id="comic-rail" class="flex row">
                 <div class="off" id="page-sticker" style="z-index: 2; margin: auto; display: flex; justify-content: center;">
-		              <a href="{{ pagination.href.next | r }}"><img id="currentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
+		              <a href="{{ pagination.href.next | r }}"><img id="oldcurrentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
 		              <img src="{{ comb + comicPage.sticker.url }}" id="sticker" class="untouchable off " alt="sticker layer">
                 </div>
 
@@ -68,6 +68,7 @@ eleventyComputed:
 				<optgroup label="PROGRESS">
 					<option value="{{ comb + comicPage.sketch.url }}">SKETCH</option>
 					<option value="{{ comb + comicPage.thumb.url }}">THUMBNAIL</option>
+				  <option value="{{ comb + comicPage.color.url }}">COLOR</option>
 				</optgroup>
 				<optgroup label="OLD">
 					<option value=".assets/pagetray/50.png">"NO. 42" (12/16/24)</option>
