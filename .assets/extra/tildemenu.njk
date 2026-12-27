@@ -38,12 +38,14 @@ layout:
 				<input type="BUTTON" id="reboot" style="max-width: 90px;" />
 			</div>
 		</div>
-	  <div>
-	    <ul>
+	  <div class="row center" style="max-width: 70%; padding: 30px;">
+	    <div class="white text">
 	      {% for item in characterData %}
-	      <li><a target="_top" href="{{ comic_data.url.dir }}{{ item.name | slugify }}.html">{{ item.name }}</a></li>
+	        <a target="_top" href="{{ comic_data.url.dir }}{{ item.name | slugify }}.html">
+	          <h3>{{ item.name }}</h3>
+	        </a>
 	      {% endfor %}
-	    </ul>
+	    </div>
 	  </div>
 	  <!--
 		<script src=".assets/js/theme.js"></script>
