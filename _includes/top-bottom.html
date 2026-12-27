@@ -9,8 +9,14 @@
     <link rel="stylesheet" href=".assets/11ty-style.css">
 
 </head>
-<body id="{{ siteFlags }}" class="blackground bg local {% if tag == 'page' %}actual{% endif %} {{ pagination.items[0].pageRatio }} {{ pagination.items[0].flags }}" style="margin-top:10px">
-  <!--contentious--><iframe src=".assets/extra/tildemenu.html" id="tildemenu" style="display: none;"></iframe>
+<body id="{{ siteFlags }}" class="
+  blackground bg local
+  {% if tag == 'page' %}actual{% endif %}
+  {{ pagination.items[0].pageRatio }}
+  {{ pagination.items[0].flags }}
+  {% if pagination.items[0].sticker.behind == true %}reverse-sticker-flag{% endif %}
+  " style="margin-top:10px">
+  <iframe src=".assets/extra/tildemenu.html" id="tildemenu" style="display: none;"></iframe>
   <div id="vWindow" style="width: 100%; position: relative;">
 	<nav id="topBookmarks" class="horizontalList" style="padding-left: 2%; position: fixed; z-index: 3; transform: translateY(-25%);">
 		<a class="top nav icon bookmark ani dynamicles save clippy white bg"></a>

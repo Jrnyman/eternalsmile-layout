@@ -162,7 +162,7 @@
 	},
 
 	{
-	"name": "page10", "date": "11/22/33", "time": "10:30 AM", "article": "10a.html", "flags": "", "pageRatio": "v1",
+	"name": "page10", "date": "11/22/33", "time": "10:30 AM", "article": "10a.html", "flags": "", "pageRatio": "v2",
 	"sticker": 	{"url": "dev.png", 	"behind": false},
 	"bw": 		{"url": "12r.webp", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": "12c.webp",	"date": "11/22/33",	"time": "10:30 AM"},

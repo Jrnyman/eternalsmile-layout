@@ -212,9 +212,10 @@ body.v2 * .page, body.v2 * #page-sticker {aspect-ratio: {{ comicWidth }}/{{ comi
     max-width: 200%;
     max-height: 2000px;
     transform: translateY(-6.25%);
+    z-index: 2;
 }
-.reverse-sticker, body.reverse-sticker-flag * #comicimage { /*this is put on the current layer*/
-	z-index: 1;
+.reverse-sticker, body.reverse-sticker-flag * #comicimage, body.reverse-sticker-flag * #currentpage { /*this is put on the current layer*/
+	z-index: 3;
 }
 #underpage {
     max-width: 1000px;
