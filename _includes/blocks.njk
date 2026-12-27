@@ -81,3 +81,10 @@
 	</tbody>
 </table>
 {% endblock %}
+
+{% macro cfwLegacyPageHolder() %}
+<div class="off" id="page-sticker" style="z-index: 2; margin: auto; display: flex; justify-content: center;">
+  <a href="{{ pagination.href.next | r }}"><img id="oldcurrentpage" class="white bg page dynamicles ani{% if comicPage.sticker.behind %} reverse-sticker{% endif %}" alt="current page" src="{{ default }}"></a>
+  <img src="{{ comb + comicPage.sticker.url }}" id="sticker" class="untouchable off " alt="sticker layer">
+</div>
+{% endmacro %}

@@ -58,12 +58,12 @@
 	"sticker": 	{"url": "5s.webp", 	"behind": true},
 	"bw": 		{"url": ".sheets/erinleft.webp", 	"date": "11/22/33", 	"time": "10:30 AM"},
 	"color": 	{"url": ".sheets/113 left100c.webp",	"date": "11/22/33",	"time": "10:30 AM"},
-	"sketch": 	{"url": "old/5s.webp",	"date": "11/22/33",	"time": "10:30 AM"},
+	"sketch": 	{"url": ".sheets/sketch left.webp",	"date": "11/22/33",	"time": "10:30 AM"},
 	"thumb": 	{"url": "old/5t.webp",	"date": "11/22/33",	"time": "10:30 AM"},
 	"rightPage": {
 		"bw": 		{"url": ".sheets/110 right.webp"},
 		"color": 	{"url": ".sheets/113 right.webp"},
-		"sketch":	{"url": null},
+		"sketch":	{"url": ".sheets/sketch right.webp"},
 		"thumb":	{"url": "old/6t.webp"}
 	},
 	"alts": {
