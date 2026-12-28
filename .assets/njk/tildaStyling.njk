@@ -13,4 +13,21 @@
   overflow: hidden;
   pointer-events: none;
 }
+
+#tildemenu {
+	z-index: 999;
+	backdrop-filter: blur(10px);
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	width: 100vw;
+	height:80vh;
+	background-color: rgba(var(--black), 0.75) ;
+	border: none;
+	transform: translateY(-100%);
+	transition: transform 450ms ease-in-out;
+	display: none;
+}
 /* tildaStyling end */
