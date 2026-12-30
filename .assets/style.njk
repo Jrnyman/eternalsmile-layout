@@ -34,13 +34,7 @@ body, html {overflow-x: hidden;}
 	.row.center {align-items: center;}
 	.row hr {flex: 1 1 3px; width:100%;flex-basis:unset;}
 
-	body#chapter-select-page main * .archivelist {max-width: initial; min-height: unset;}
-	body#chapter-select-page main * img#chapter-cover {left: 0; right: 0; margin: auto; max-width: 100%; mask-image: linear-gradient(to bottom, black, transparent 97%)!important;}
-	body#chapter-select-page main * .archivelist {gap: min(7vw, 40px);}
-	body#chapter-select-page main * .archivelist li {font-size: min(12vw, 60px);}
-	body#chapter-select-page main * .archivelist li:nth-child(2n) {background-color: rgba(var(--white), 0.12); backdrop-filter: blur(3px);}
-	body#chapter-select-page main > .not.row.center > div {width: unset; text-align: center; padding-bottom: 30px;}
-	body#chapter-select-page main * h1 {padding-bottom: 10px;}
+
 
 }
 
@@ -55,7 +49,6 @@ body, html {overflow-x: hidden;}
 	}
 	body.double * #comic-rail {width: calc(calc(1600px + 4px) + calc(100cqw - 800px));}
 	#comic-rail {width: {{comicWidth}}px;}
-	body#chapter-select-page main {padding-bottom: 130px;}
     #underpage, #mobileSub, .mobile{
         display: none;
     }
@@ -84,12 +77,10 @@ body, html {overflow-x: hidden;}
     #nextpage {
 	    left: calc(70% + 300px);
 	    float: right;
-
 	    z-index: 2;
-
 	    animation: page-come-in 1s;
-}
-	body#chapter-select-page main > .not.row.center > div {width: 780px;}
+    }
+
 }
 
 @media (max-width: 499px) {}
@@ -638,58 +629,21 @@ span.key::before {
 	padding-left: 8px;
 	opacity: 0.9;
 }
-.archivelist { max-width: 290px; min-height:550px;}
-.archivelist a {display: inline-block; width: 100%;}
-.archivelist a:link{color: var(--eternalsmileWhite);}
-.archivelist a:visited{color: rgb(121, 121, 121);}
-.archivelist li:hover{background-color: var(--eternalsmileGrey);}
-.archivelist li {
-	font-size: 22px;
-	font-family: {{ comic_data.assets.fonts.bold.name | safe }};
-	list-style-type: none;
-	margin-bottom: 10px;
 
-}
 .verify, .verifyd {display: inline; padding: unset;}
 .verify {background-color: rgb(255, 0 , 255);}
 .verify.ok, .verifyd {background-color: unset;}
 body.local.actual * main {padding-top: 30px !important;}
 body.local * #underpage {transform: unset;}
-body#chapter-select-page article * img {align-self: center;}
-body#chapter-select-page article * ul li {
-	font-size: 17px;
-	letter-spacing:0px;
-	display:flex;
-	align-items:end;
-	list-style-type:none;
-	text-transform:uppercase;
-	font-family:{{ comic_data.assets.fonts.bold.name | safe }};
-	text-wrap: nowrap;
-	gap: 23px;
-}
-body#chapter-select-page article * ul {margin: unset;padding-right: 40px;}
-body#chapter-select-page article * ul li:nth-of-type(2n) {background-color: unset;}
-body#chapter-select-page article * .key {width: 45px; height: 45px; margin-left: unset; margin-right: unset;}
-body#chapter-select-page article * span.key::before {bottom: 8px; right: 9px; top: 2px;}
-body#chapter-select-page article * span.key {font-size: 19px;}
-body#chapter-select-page article * a {color: rgb(var(--white)); opacity: 0.7;}
 
 
-.blogcontent p {line-height: 2;}
+
 body.clear-prev * #back3, body.clear-prev * #previous3 {opacity: 0; left: -200%; animation: page-get-out 2s ease-in; pointer-events: none;}
 body.clear-prev * #back2, body.clear-prev * #previous2 {opacity: 0; left: -200%; animation: page-get-out 2.5s ease-in; pointer-events: none;}
 body.clear-prev * #back1, body.clear-prev * #previous1 {opacity: 0; left: -200%; animation: page-get-out 3s ease-in; pointer-events: none;}
 
-
-
 /*Extra stuff from old version*/
 
-
-#comicimage {height: auto;}
-.loadplace-inactive {
-	opacity:0.5;
-	display: none;
-}
 .jquoticles {
 	background-size: 60px;
 	padding-left: 70px;
