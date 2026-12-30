@@ -102,11 +102,11 @@ body, html {overflow-x: hidden;}
 
 a {text-decoration: none;}
 .white.bg, #comicimage, #previous1, #previous2, #previous3, #nextone {background-color: var(--eternalsmileWhite);}
-.white.text, .white.text a, body {color: var(--eternalsmileWhite);}
-.grey.bg, .cred a:hover {background-color: var(--eternalsmileGrey);}
+.white.text, .white.text a, body, .box a:link, .box a:visited, a:link, a:visited {color: var(--eternalsmileWhite);}
+.grey.bg, .cred a:hover, .credplug div a:hover {background-color: var(--eternalsmileGrey);}
 .grey.text, .grey.text a  {color: var(--eternalsmileGrey);}
 .light.grey.bg {background-color: var(--eternalsmileLightGrey);}
-.light.grey.text, .light.grey.text a, .secondary.text, blockquote, .cred, .cred a, address {color: var(--eternalsmileLightGrey);}
+.light.grey.text, .light.grey.text a, .secondary.text, blockquote, .cred, .cred a, address, .credplug div a, .crediticles, .nl-archivecomicposttime {color: var(--eternalsmileLightGrey);}
 .blackground.bg {background-color: var(--eternalsmileBlackground);}
 .blackground.text, .blackground.text a {color: var(--eternalsmileBlackground);}
 .black.bg {background-color: var(--eternalsmileBlack);}
@@ -117,10 +117,10 @@ a {text-decoration: none;}
 #underpage, #mobileSub {z-index:1;}
 .boldify, .iconBox {white-space:nowrap;}
 
-.fancyText, .cred p, .cred, address {font-family:{{ comic_data.assets.fonts.serif.name | safe }};}
+.fancyText, .cred p, .cred, address, .nl-archivecomicposttime {font-family:{{ comic_data.assets.fonts.serif.name | safe }};}
 
 .divided >#pageSelect::after {font-size:30px;}
-.divided >*::after, .cred.plug >*::after {
+.divided >*::after, .cred.plug >*::after, .credplug div:after {
 	content:"/";
 	padding-left: 5px;
 	padding-right: 5px;
@@ -141,7 +141,7 @@ a {text-decoration: none;}
     transition: -webkit-filter 400ms, border-radius 1s, left 400ms, filter 400ms, opacity 400ms, transform 400ms, background-color 0.25s, translate 1000ms;
 }
 
-.untouchable {
+.untouchable, .text-bg, #sticker {
     pointer-events: none;
     user-select: none;
     -webkit-user-select: none;
@@ -161,11 +161,21 @@ a {text-decoration: none;}
 	overflow:auto;
 }
 
-body.v1 * .page::before {width: var(--comicWidth);}
-body.v2 * .page::before {width: var(--v2comicWidth);}
+/* doing sets right here because holy moly is that alot */
+{% set v1before = ", body.v1 * #comicimage::before, body.v1 * #previous1::before, body.v1 * #previous2::before, body.v1 * #previous3::before, body.v1 * #nextone::before" %}
+{% set v2before = ", body.v2 * #comicimage::before, body.v2 * #previous1::before, body.v2 * #previous2::before, body.v2 * #previous3::before, body.v2 * #nextone::before" %}
 
-body.v1 * .page, body.v1 * #page-sticker {aspect-ratio: 4/7; max-width: var(--comicWidth);}
-body.v2 * .page, body.v2 * #page-sticker {aspect-ratio: {{ comicWidth }}/{{ comicHeight }}; max-width: var(--v2comicWidth);}
+body.v1 * .page::before{{ v1before }} {width: var(--comicWidth);}
+body.v2 * .page::before{{ v2before }} {width: var(--v2comicWidth);}
+
+body.v1 * .page, body.v1 * #page-sticker, body.v1 * body.actual * main > div, body.v1 * #comicimage, body.v1 * #previous1, body.v1 * #previous2, body.v1 * #previous3, body.v1 * #nextone {
+  aspect-ratio: 4/7;
+  max-width: var(--comicWidth);
+}
+body.v2 * .page, body.v2 * #page-sticker, body.v2 * body.actual * main > div, body.v2 * #comicimage, body.v2 * #previous1, body.v2 * #previous2, body.v2 * #previous3, body.v2 * #nextone {
+  aspect-ratio: {{ comicWidth }}/{{ comicHeight }};
+  max-width: var(--v2comicWidth);
+}
 .page, body.actual * main > div{
 	font-size: 0;
 
