@@ -176,15 +176,15 @@ body.v2 * .page, body.v2 * #page-sticker, body.v2 * body.actual * main > div, bo
   aspect-ratio: {{ comicWidth }}/{{ comicHeight }};
   max-width: var(--v2comicWidth);
 }
-.page, body.actual * main > div{
+.page, body.actual * main > div, #comicimage, #previous1, #previous2, #previous3, #nextone{
 	font-size: 0;
 
 	left: 0;
 	right: 0;
 }
-#back3 {transform: translate(calc(-5.7% * 3), calc(3.25714% * 3));}
-#back2 {transform: translate(calc(-5.7% * 2), calc(3.25714% * 2));}
-#back1 {transform: translate(-5.7%, 3.25714%);}
+#back3, #previous3 {transform: translate(calc(-5.7% * 3), calc(3.25714% * 3));}
+#back2, #previous2 {transform: translate(calc(-5.7% * 2), calc(3.25714% * 2));}
+#back1, #previous1 {transform: translate(-5.7%, 3.25714%);}
 
 
 #sticker {
@@ -395,6 +395,7 @@ li.current, li.complete, .progress * li, #behindContent {
 	list-style-type: none;
 	display: flex;
 }
+ul.simple >*, ul.simple * li {background-color: unset !important;}
 .progress {margin: auto; max-width: 700px;}
 .progress * {list-style-type: none;}
 .progress, ul.progress li, .blogmeta, table.goals tr td:nth-of-type(1) span {
@@ -444,8 +445,8 @@ blockquote::before {
 	opacity: 0.7;
 	width: 60px;
 }
-blockquote.j::before {background-image:url(metacontent/icons/jread3.svg);}
-blockquote.j {padding-left:70px;}
+blockquote.j::before, .jquoticles {background-image:url(metacontent/icons/jread3.svg);}
+blockquote.j, .jquoticles {padding-left:70px;}
 article h1 {font-size: 30px;}
 h1 span, .cred.icles {align-items: flex-start;}
 h1 span {
@@ -512,7 +513,7 @@ table.goals.next {max-width: 1100px;}
 	width: 100%;
 	border-radius: 10px;
 }
-.cred span {margin: 5px; font-size: 17px;}
+.cred span, .crediticles {margin: 5px; font-size: 17px;}
 .pic.cred, .cred {text-transform:uppercase;}
 .pic.cred, .blogmeta {
 	width:fit-content;
@@ -533,7 +534,7 @@ table.goals.next {max-width: 1100px;}
 .cred.icles .cred.plug {flex-basis: 70%; justify-content:unset;}
 .cred.main img {max-width: 200px;}
 .cred.main, #mainnav a, .box h1, .box h2, .box h3, .nl-archive-page h1.center, table.goals tr td:nth-of-type(1),
-table.goals tr td:nth-of-type(3), table.goals th:nth-of-type(1), table.goals th:nth-of-type(3) {text-align: center;}
+table.goals tr td:nth-of-type(3), table.goals th:nth-of-type(1), table.goals th:nth-of-type(3), .nl-archive-back-link {text-align: center;}
 .cred.main span:nth-child(3) {margin-top:-6px;}
 .cred.main .cred.plug {max-width:420px;}
 .cred.main.collab {gap: 50px;}

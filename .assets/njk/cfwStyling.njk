@@ -8,13 +8,14 @@
 	max-width:100%;
 	height:auto;
 }
+#commentform.postcomment {width: 800px; max-width: 100vw;}
 .comment-box, #commentform {
 	padding-left:20px;
 	padding-right:20px;
 	padding-bottom:20px;
 	padding-top:20px;
-	width: 800px;
-	max-width: 100%;
+	/* width: 800px; */
+	/* max-width: 100%; */
 }
 .comment img {
 	height:auto;
@@ -39,12 +40,18 @@
 }
 .blog .postime {
 	float: unset;
+	font-family: {{ comic_data.assets.fonts.serif.name | safe }};
 	font-size: 11px;
+	text-transform: uppercase;
 	color: unset;
 	opacity: 0.25;
+	color: unset;
 }
-.blogtitle {font-size: 50px;}
+.blog.box {padding: unset;}
+.blogtitle, .box.blog h2 {font-size: 50px;}
 .blogcontent ul, .blogcontent ol {width: 50%; min-width: fit-content;}
+.blogmeta {margin-top: 10px;}
+.blogcontent p img, .blogcontent img {margin: 70px;}
 #authornotes .comment:not(:last-of-type) {margin-bottom:40px;}
 .authordata {
 	text-align:left;
@@ -56,12 +63,14 @@
 
 	text-transform: uppercase;
 }
+.blog .authordata {opacity: 0.25;}
 .avatar {
 	float:left;
 	margin-right:15px;
 	position: absolute;
 	z-index: -1;
 	mask-image: linear-gradient(to right, rgb(0, 0, 0) -20%, rgba(0,0,0,0) 75%);
+	opacity: 0.6;
 }
 .commentcontent {min-height: 120px;}
 .commentcontrol {text-align:right;}
