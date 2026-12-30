@@ -30,12 +30,9 @@ body, html {overflow-x: hidden;}
 		width: 95%;
 		position: relative;
 	}
-	.row, .cred.main.collab {flex-direction:column;}
-	.row.center {align-items: center;}
+	.row, .cred.main.collab, .plotslice {flex-direction:column;}
+	.row.center, .plotslice {align-items: center;}
 	.row hr {flex: 1 1 3px; width:100%;flex-basis:unset;}
-
-
-
 }
 
 @media (min-width: 1230px) {
@@ -57,15 +54,15 @@ body, html {overflow-x: hidden;}
         width: 70%;
     }
 
-    #back1:hover {
+    #back1:hover, #previous1:hover {
         transform: translate(calc(-5.7% - 14px), 3.25714%);
         filter: blur(0) brightness(0.95);
     }
-    #back2:hover {
+    #back2:hover, #previous2:hover {
         transform: translate(calc(-5.7% * 2 - 14px), calc(3.25714% * 2));
         filter: blur(0) brightness(0.85);
     }
-    #back3:hover {
+    #back3:hover, #previous3:hover {
         transform: translate(calc(-5.7% * 3 - 14px), calc(3.25714% * 3));
         filter: blur(0) brightness(0.75);
     }
