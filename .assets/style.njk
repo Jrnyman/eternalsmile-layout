@@ -66,12 +66,12 @@ body, html {overflow-x: hidden;}
         transform: translate(calc(-5.7% * 3 - 14px), calc(3.25714% * 3));
         filter: blur(0) brightness(0.75);
     }
-    #back1 {filter: blur(0) brightness(0.9);}
-    #back2 {filter: blur(0) brightness(0.8);}
-    #back3 {filter: blur(0) brightness(0.7);}
+    #back1, #previous1 {filter: blur(0) brightness(0.9);}
+    #back2, #previous2 {filter: blur(0) brightness(0.8);}
+    #back3, #previous3 {filter: blur(0) brightness(0.7);}
 
-    #nextpage:hover {left: calc(70% + 300px - 20px);}
-    #nextpage {
+    #nextpage:hover, #nextone:hover {left: calc(70% + 300px - 20px);}
+    #nextpage, a #nextone {
 	    left: calc(70% + 300px);
 	    float: right;
 	    z-index: 2;

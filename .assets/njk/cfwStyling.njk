@@ -86,10 +86,25 @@
 .blogcontent p {line-height: 2;}
 
 /* brute forcing compatability */
-@media (max-width: 1229px) {     /* Tablet small mode is on */
+@media (max-width: 1229px) {            /* Tablet small mode is on */
   .credplug img, #bonus {border-radius: 10px;}
   .author {font-size:20px;}
   .avatar {transform: translateX(-70px);}
 }
-
+@media (min-width: 1230px) {             /* Desktop big mode is on */
+  .avatar img {
+    max-width:100px;
+    max-height:100px;
+  }
+  .avatar { transform: translateX(-70px); }
+}
+@media (max-width: 499px) {               /*This isn't real */
+  .avatar img {
+    max-width: 75%;
+    margin-left: 30%;
+    max-height:75px;
+  }
+  .avatar {transform: translateX(-50px);}
+  .reply {opacity: 0.5;}
+}
 /* cfwStyling end */
