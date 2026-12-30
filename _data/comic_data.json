@@ -36,6 +36,12 @@
 				"name": "'Fira Mono'"
 				}
 		},
-		"drawings": ""
+		"graphicPaths": {
+			"reading":"metacontent/icons/jread3.svg",
+			"sub":"metacontent/nav/sub.svg",
+			"point":"metacontent/icons/point.svg",
+			"archiveText":"extra/archive-text.svg",
+			"blogText":"extra/blog-text.svg"
+		}
 	}
 }

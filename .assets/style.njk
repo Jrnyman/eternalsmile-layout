@@ -237,7 +237,7 @@ body.local * .nav.icon {max-width: 120px;}
 
 .subButton {min-width:130px;}
 .subButton:before{
-	background-image: url(metacontent/nav/sub.svg);
+	background-image: url({{ comic_data.assets.graphicPaths.sub }});
 	background-size: 100px;
 	background-color:var(--subGreen);
 	top: -50%;
@@ -277,8 +277,8 @@ body.local * .subButton {max-width: unset !important; min-width: max-content !im
 }
 .textbackground img {animation: page-come-in 2s ease-out; animation-delay: -1s; }
 .textbackground.static img, .textbackground.static:before {animation: unset}
-.archive.textbackground:before {background-image: url(extra/archive-text.svg);}
-.blog.textbackground:before {background-image: url(extra/blog-text.svg); background-size: 67px;}
+.archive.textbackground:before {background-image: url({{ comic_data.assets.graphicPaths.archiveText }});}
+.blog.textbackground:before {background-image: url({{ comic_data.assets.graphicPaths.blogText }}); background-size: 67px;}
 
 .iconBox, .textbackground {
 	overflow:hidden;
@@ -386,7 +386,7 @@ li.current::before {
 	display: inline-flex;
 	align-self: center;
 	background-size: contain;
-	background-image: url(metacontent/icons/point.svg);
+	background-image: url({{ comic_data.assets.graphicPaths.point }});
 	position:absolute;
 	margin-left: -75px;
 	animation: cursor-a 1s ease-in-out infinite;
@@ -445,7 +445,7 @@ blockquote::before {
 	opacity: 0.7;
 	width: 60px;
 }
-blockquote.j::before, .jquoticles {background-image:url(metacontent/icons/jread3.svg);}
+blockquote.j::before, .jquoticles {background-image:url({{ comic_data.assets.graphicPaths.reading }});}
 blockquote.j, .jquoticles {padding-left:70px;}
 article h1 {font-size: 30px;}
 h1 span, .cred.icles {align-items: flex-start;}
@@ -499,7 +499,7 @@ table.goals.next {max-width: 1100px;}
 	min-width:0;
 	max-width:95px;
 }
-.j.ex {content: url('metacontent/icons/jread3.svg');}
+.j.ex {content: url('{{ comic_data.assets.graphicPaths.reading }}');}
 .atty, .cred.icles span::after, .cred.main span:nth-child(3):after {
 	display: inline-block;
 	content:"@";
