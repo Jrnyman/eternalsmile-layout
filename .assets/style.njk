@@ -17,16 +17,16 @@ body, html {overflow-x: hidden;}
 	#topBookmarks, #dSub, body.local * #underpage #bookmarkside {display: none;}
 	.page, #mainnav>*, .rounder, .cred img, .cred a, hr, li, body#chapter-select-page main * img, #comicimage, #previous1, #previous2, #previous3, #nextone {border-radius: 10px;}
 
-	#back1 {filter: blur(5px) brightness(0.5);}
-	#back2 {filter: blur(7px) brightness(0.4);}
-	#back3 {filter: blur(9px) brightness(0.3);}
+  #back1, #previous1 {filter: blur(5px) brightness(0.5);}
+	#back2, #previous2 {filter: blur(7px) brightness(0.4);}
+	#back3, #previous3 {filter: blur(9px) brightness(0.3);}
 	#behindContent a {pointer-events: none;}
 
-	#nextpage {
-		left: 105%;
+	#nextpage, #nextone {
+		left: 105% !important;
 	}
 
-	.wrap {
+	.wrap, .blog.box {
 		width: 95%;
 		position: relative;
 	}
