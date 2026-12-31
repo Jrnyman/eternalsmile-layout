@@ -103,7 +103,6 @@ switch (true) {
         const gmLeftpage = document.getElementById('currentpage') || document.querySelectorAll('.comicsegmentimage')[0];
         gmLeftpage.draggable = false;
         gmRightpage.draggable = false;
-        break;
     default:
         function Overlaper(el1, el2) {
         const rect1 = el1.getBoundingClientRect();
