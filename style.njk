@@ -2,12 +2,14 @@
 permalink: .assets/11ty-style.css
 layout: 
 ---
-{% set Choice = "local" %}
-{% set antiChoice = "hosted" %}
-
-{% include ".assets/es-symbols.css" %}
-{% include ".assets/es-extra.css" %}
-{% include ".assets/style.njk" %}
-{% include ".assets/njk/indexStyling.njk" %}
-{% include ".assets/njk/tildaStyling.njk" %}
-{% include ".assets/njk/miniStyling.njk" %}
+{%- set Choice = "local" -%}
+{%- set antiChoice = "hosted" -%}
+{%- set css -%}
+	{%- include ".assets/es-symbols.css" -%}
+	{%- include ".assets/es-extra.css" -%}
+	{%- include ".assets/style.njk" -%}
+	{%- include ".assets/njk/indexStyling.njk" -%}
+	{%- include ".assets/njk/tildaStyling.njk" -%}
+	{%- include ".assets/njk/miniStyling.njk" -%}
+{%- endset -%}
+{{ css | cssmin | safe }}
