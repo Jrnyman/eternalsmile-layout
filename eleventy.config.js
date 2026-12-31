@@ -1,7 +1,9 @@
-module.exports = async function (eleventyConfig) {
+import { transform } from "lightningcss";
+
+export default function (eleventyConfig) {
+
 
 	//eleventyConfig.addGlobalData("permalink", "/{{ page.filePathStem }}.html");
-
 	eleventyConfig.addGlobalData("layout", "top-bottom.html");
 	eleventyConfig.addPassthroughCopy(".assets/metacontent/icons");
 	eleventyConfig.addPassthroughCopy(".assets/metacontent/nav");
@@ -41,8 +43,17 @@ module.exports = async function (eleventyConfig) {
 		};
 	});
 	
+	eleventyConfig.addFilter("cssmin", function (code) {
+    let { code: minified } = transform({
+      filename: "style.css",
+      code: Buffer.from(code),
+      minify: true,
+    });
+    return minified.toString();
+  });
 };
-
-const path = require("path");
-const { glob } = require('node:fs/promises');
+// import fs from "node:fs/promises";
+// import path from "node:path";
+// const path = require("path");
+// const { glob } = require('node:fs/promises');
 
