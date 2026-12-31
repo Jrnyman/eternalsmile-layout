@@ -96,6 +96,9 @@ const gmRightpage = document.getElementById('rightpage') || document.querySelect
 switch (true) {
     case cfwContainer == null && localContainer == null:
         break;
+    case document.getElementById('comicimagelink') != null: //cfw adds an <a id="comicimagelink"> in between the img and stuff before it, so i have to check this
+        document.querySelectorAll('#comicimagelink')[0].draggable = false;
+        document.querySelectorAll('#comicimagelink')[1].draggable = false;
     case cfwContainer != null:
         const gmLeftpage = document.getElementById('currentpage') || document.querySelectorAll('.comicsegmentimage')[0];
         gmLeftpage.draggable = false;
