@@ -1,6 +1,6 @@
 {% set comicWidth = comic_data.actualComicWidth / 2 %}
 {% set comicHeight = comic_data.actualComicHeight / 2 %}
-.off, .hosted, body.local * .bookmark, body#chapter-select-page * .arrow, body.local * header .arrow, body.local * hr.main.splitter {display: none !important;}
+.off, .{{ antiChoice }}, body.{{ Choice }} * .bookmark, body#chapter-select-page * .arrow, body.{{ Choice }} * header .arrow, body.{{ Choice }} * hr.main.splitter {display: none !important;}
 {% include ".assets/njk/cssVars.njk" %}
 body {margin:0;}
 body, html {overflow-x: hidden;}
@@ -13,7 +13,7 @@ body, html {overflow-x: hidden;}
 @media (max-width: 1229px) {
     /* Tablet small mode is on */
 
-	#topBookmarks, #dSub, body.local * #underpage #bookmarkside {display: none;}
+	#topBookmarks, #dSub, body.{{ Choice }} * #underpage #bookmarkside {display: none;}
 	.page, .comicsegmentimage, #mainnav>*, .rounder, .cred img, .cred a, hr, li, body#chapter-select-page main * img, #comicimage, #previous1, #previous2, #previous3, #nextone {border-radius: 10px;}
 
   #back1, #previous1 {filter: blur(5px) brightness(0.5);}
@@ -200,7 +200,7 @@ body.v2 * .page, body.v2 * .comicsegmentimage, body.v2 * #page-sticker, body.v2 
     transform: translateY(-25%);
 }
 #underpage.horizontalList >* {flex-basis: 250px;}
-body.local * #underpage.horizontalList >* {flex-basis: 100%; justify-content: space-around;}
+body.{{ Choice }} * #underpage.horizontalList >* {flex-basis: 100%; justify-content: space-around;}
 
 a.bookmark:hover  {
     transform: translateY(1%);
@@ -215,7 +215,7 @@ a.bookmark:hover  {
 }
 .flip {transform: scale(-1);}
 .nav.icon {max-width: 170px;}
-body.local * .nav.icon {max-width: 120px;}
+body.{{ Choice }} * .nav.icon {max-width: 120px;}
 .nav.icon.arrow:hover {filter: brightness(0.8);}
 .clippy.arrow {
 	max-height:170px;
@@ -241,7 +241,7 @@ body.local * .nav.icon {max-width: 120px;}
 	min-width: 1000px;
 }
 .subButton.intro:before, .textbackground:before {animation: background-slide 1.5s ease-out;}
-body.local * .subButton {max-width: unset !important; min-width: max-content !important;}
+body.{{ Choice }} * .subButton {max-width: unset !important; min-width: max-content !important;}
 .subButton span >* {
 	background-color: var(--eternalsmileBlackground);
 	width: 25px;
@@ -348,7 +348,7 @@ li {
 	padding-right: 7px;
 }
 /* li:nth-of-type(even),  */
-.pattern a:nth-child(even) *, table.goals tr:nth-of-type(even) {
+.progress li:nth-of-type(even),.pattern a:nth-child(even) *, table.goals tr:nth-of-type(even) {
 	background-color: rgba(var(--white), 0.06);
 }
 ol li::marker {
@@ -637,8 +637,8 @@ span.key::before {
 .verify, .verifyd {display: inline; padding: unset;}
 .verify {background-color: rgb(255, 0 , 255);}
 .verify.ok, .verifyd {background-color: unset;}
-body.local.actual * main {padding-top: 30px !important;}
-body.local * #underpage {transform: unset;}
+body.{{ Choice }}.actual * main {padding-top: 30px !important;}
+body.{{ Choice }} * #underpage {transform: unset;}
 
 
 
