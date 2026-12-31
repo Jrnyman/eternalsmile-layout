@@ -86,14 +86,20 @@ function startInertia() {
   }
 }
 
+const cfwContainer = document.querySelector('.comicsegments');
+const localContainer = document.getElementById('rightpage');
 
 const gmNextpage = document.getElementById('nextpage');
 const gmRightpage = document.getElementById('rightpage') || document.querySelectorAll('.comicsegmentimage')[1];
 
 // i can't do draggable=false in the dom on cfw
-const gmLeftpage = document.getElementById('currentpage') || document.querySelectorAll('.comicsegmentimage')[0];
-gmLeftpage.draggable = false;
-gmRightpage.draggable = false;
+switch (true) {
+    case cfwContainer != null:
+        const gmLeftpage = document.getElementById('currentpage') || document.querySelectorAll('.comicsegmentimage')[0];
+        gmLeftpage.draggable = false;
+        gmRightpage.draggable = false;
+        break;
+}
 
 function Overlaper(el1, el2) {
   const rect1 = el1.getBoundingClientRect();
