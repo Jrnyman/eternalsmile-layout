@@ -2,27 +2,30 @@
 permalink: .assets/extra/cfwCSS.css
 layout:
 ---
-{% set Choice = "hosted" %}
-{% set antiChoice = "local" %}
+{%- set Choice = "hosted" -%}
+{%- set antiChoice = "local" -%}
 
-{% set 'comic_data.actualComicWidth' = "1600" %}
-{% set 'comic_data.actualComicHeight' = "2438" %}
+{%- set 'comic_data.actualComicWidth' = "1600" -%}
+{%- set 'comic_data.actualComicHeight' = "2438" -%}
 
-{% set 'comic_data.assets.fonts.text.name' = "'Francois One'" %}
-{% set 'comic_data.assets.fonts.text.path' = "/files/fonts/francois-one-v21-latin-regular.woff2" %}
-{% set 'comic_data.assets.fonts.code.name' = "'Fira Mono'" %}
-{% set 'comic_data.assets.fonts.code.path' = "/files/fonts/FiraMono-Regular.woff2" %}
-{% set 'comic_data.assets.fonts.bold.name' = "'Archivo Black'" %}
-{% set 'comic_data.assets.fonts.bold.path' = "/files/fonts/ArchivoBlack-Regular.woff2" %}
-{% set 'comic_data.assets.fonts.serif.name' = "Libertinus" %}
-{% set 'comic_data.assets.fonts.serif.path' = "/files/fonts/LibertinusSerif-Regular.woff2" %}
+{%- set 'comic_data.assets.fonts.text.name' = "'Francois One'" -%}
+{%- set 'comic_data.assets.fonts.text.path' = "/files/fonts/francois-one-v21-latin-regular.woff2" -%}
+{%- set 'comic_data.assets.fonts.code.name' = "'Fira Mono'" -%}
+{%- set 'comic_data.assets.fonts.code.path' = "/files/fonts/FiraMono-Regular.woff2" -%}
+{%- set 'comic_data.assets.fonts.bold.name' = "'Archivo Black'" -%}
+{%- set 'comic_data.assets.fonts.bold.path' = "/files/fonts/ArchivoBlack-Regular.woff2" -%}
+{%- set 'comic_data.assets.fonts.serif.name' = "Libertinus" -%}
+{%- set 'comic_data.assets.fonts.serif.path' = "/files/fonts/LibertinusSerif-Regular.woff2" -%}
 
-{% set 'comic_data.assets.graphicPaths.blogText' = "/files/images/sitewide/blog-text.svg" %}
-{% set 'comic_data.assets.graphicPaths.archiveText' = "/files/images/sitewide/archive-text.svg" %}
-{% set 'comic_data.assets.graphicPaths.sub' = "/files/icons/sub.svg" %}
-{% set 'comic_data.assets.graphicPaths.point' = "/files/images/sitewide/point.svg" %}
-{% set 'comic_data.assets.graphicPaths.reading' = "/files/icons/jread3.svg" %}
+{%- set 'comic_data.assets.graphicPaths.blogText' = "/files/images/sitewide/blog-text.svg" -%}
+{%- set 'comic_data.assets.graphicPaths.archiveText' = "/files/images/sitewide/archive-text.svg" -%}
+{%- set 'comic_data.assets.graphicPaths.sub' = "/files/icons/sub.svg" -%}
+{%- set 'comic_data.assets.graphicPaths.point' = "/files/images/sitewide/point.svg" -%}
+{%- set 'comic_data.assets.graphicPaths.reading' = "/files/icons/jread3.svg" -%}
 
-{% include ".assets/es-extra.css" %}
-{% include ".assets/style.njk" %}
-{% include ".assets/njk/cfwStyling.njk" %}
+{%- set css -%}
+	{%- include ".assets/es-extra.css" -%}
+	{%- include ".assets/style.njk" -%}
+	{%- include ".assets/njk/cfwStyling.njk" -%}
+{%- endset -%}
+{{ css | cssmin | safe }}
