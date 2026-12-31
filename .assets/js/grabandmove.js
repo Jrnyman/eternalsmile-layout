@@ -88,7 +88,7 @@ function startInertia() {
 
 
 const gmNextpage = document.getElementById('nextpage');
-const gmRightpage = document.getElementById('rightpage');
+const gmRightpage = document.getElementById('rightpage') || document.querySelectorAll('.comicsegmentimage')[1];
 
 function Overlaper(el1, el2) {
   const rect1 = el1.getBoundingClientRect();
