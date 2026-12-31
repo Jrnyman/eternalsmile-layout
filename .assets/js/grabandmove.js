@@ -94,46 +94,49 @@ const gmRightpage = document.getElementById('rightpage') || document.querySelect
 
 // i can't do draggable=false in the dom on cfw
 switch (true) {
+    case cfwContainer == null && localContainer == null:
+        break;
     case cfwContainer != null:
         const gmLeftpage = document.getElementById('currentpage') || document.querySelectorAll('.comicsegmentimage')[0];
         gmLeftpage.draggable = false;
         gmRightpage.draggable = false;
         break;
+    default:
+        function Overlaper(el1, el2) {
+        const rect1 = el1.getBoundingClientRect();
+        const rect2 = el2.getBoundingClientRect();
+
+        const isOverlapping = !(
+            rect1.right < rect2.left ||
+            rect1.left > rect2.right ||
+            rect1.bottom < rect2.top ||
+            rect1.top > rect2.bottom
+        );
+
+          if (isOverlapping) {
+            el1.classList.add('gmDodge');
+          } else {
+            el1.classList.remove('gmDodge');
+          };
+
+        };
+
+        container.addEventListener('scroll', () => Overlaper(gmNextpage, gmRightpage));
+        window.addEventListener('resize', () => Overlaper(gmNextpage, gmRightpage));
+
+        //scroll 50
+        window.addEventListener('DOMContentLoaded', () => {
+          if (container) {
+            setTimeout(() => {
+            const halfScrolled = (container.scrollWidth - container.clientWidth) / 2;
+            //container.scrollLeft = (container.scrollWidth - container.clientWidth) / 2;
+
+            container.scrollTo({
+              left: halfScrolled,
+              behavior: 'smooth'
+            });
+            }, 1360);
+          }
+        });
 }
 
-function Overlaper(el1, el2) {
-  const rect1 = el1.getBoundingClientRect();
-  const rect2 = el2.getBoundingClientRect();
-
-  const isOverlapping = !(
-    rect1.right < rect2.left ||
-    rect1.left > rect2.right ||
-    rect1.bottom < rect2.top ||
-    rect1.top > rect2.bottom
-  );
-
-  if (isOverlapping) {
-    el1.classList.add('gmDodge');
-  } else {
-    el1.classList.remove('gmDodge');
-  };
-
-};
-
-container.addEventListener('scroll', () => Overlaper(gmNextpage, gmRightpage));
-window.addEventListener('resize', () => Overlaper(gmNextpage, gmRightpage));
-
-//scroll 50
-window.addEventListener('DOMContentLoaded', () => {
-  if (container) {
-    setTimeout(() => {
-    const halfScrolled = (container.scrollWidth - container.clientWidth) / 2;
-    //container.scrollLeft = (container.scrollWidth - container.clientWidth) / 2;
-
-    container.scrollTo({
-      left: halfScrolled,
-      behavior: 'smooth'
-    });
-    }, 1360);
-  }
-});
