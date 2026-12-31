@@ -1,6 +1,6 @@
 {% set comicWidth = comic_data.actualComicWidth / 2 %}
 {% set comicHeight = comic_data.actualComicHeight / 2 %}
-.off, .{{ antiChoice }}, body.{{ Choice }} * .bookmark, body#chapter-select-page * .arrow, body.{{ Choice }} * header .arrow, body.{{ Choice }} * hr.main.splitter {display: none !important;}
+.off, .{{ antiChoice }}, body.local * .bookmark, body#chapter-select-page * .arrow, body.{{ Choice }} * header .arrow, body.{{ Choice }} * hr.main.splitter {display: none !important;}
 {% include ".assets/njk/cssVars.njk" %}
 body {margin:0;}
 body, html {overflow-x: hidden;}
