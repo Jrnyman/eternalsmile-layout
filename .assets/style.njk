@@ -14,7 +14,7 @@ body, html {overflow-x: hidden;}
     /* Tablet small mode is on */
 
 	#topBookmarks, #dSub, body.local * #underpage #bookmarkside {display: none;}
-	.page, #mainnav>*, .rounder, .cred img, .cred a, hr, li, body#chapter-select-page main * img, #comicimage, #previous1, #previous2, #previous3, #nextone {border-radius: 10px;}
+	.page, .comicsegmentimage, #mainnav>*, .rounder, .cred img, .cred a, hr, li, body#chapter-select-page main * img, #comicimage, #previous1, #previous2, #previous3, #nextone {border-radius: 10px;}
 
   #back1, #previous1 {filter: blur(5px) brightness(0.5);}
 	#back2, #previous2 {filter: blur(7px) brightness(0.4);}
@@ -112,7 +112,7 @@ a {text-decoration: none;}
 .black.text, .black.text a {color: var(--eternalsmileBlack);}
 
 .relative, .iconBox, #underpage {position: relative;}
-.absolute, .page, #sticker, .text-bg, #comicimage, #previous1, #previous2, #previous3, #nextone {position: absolute;}
+.absolute, .page, .comicsegmentimage, #sticker, .text-bg, #comicimage, #previous1, #previous2, #previous3, #nextone {position: absolute;}
 #underpage, #mobileSub {z-index:1;}
 .boldify, .iconBox {white-space:nowrap;}
 
@@ -148,13 +148,13 @@ a {text-decoration: none;}
     -moz-user-select: none;
 }
 .flexify, .horizontalList, .iconBox, .iconBox > span, .text-bg, h1 span, .row, .pic.cred, .cred {display:flex;}
-.center, .horizontalList, .page, .banner, .cred.main, #comicimage, #previous1, #previous2, #previous3, #nextone {
+.center, .horizontalList, .page, .comicsegmentimage, .banner, .cred.main, #comicimage, #previous1, #previous2, #previous3, #nextone {
 	align-content: center;
 	align-items:center;
 	margin:auto;
 }
 .horizontalList {flex-direction: row; gap: 3%;}
-.horizontalList >*, .page, body.actual * main > div, #comicimage, #previous1, #previous2, #previous3, #nextone {width: 100%;}
+.horizontalList >*, .page, .comicsegmentimage, body.actual * main > div, #comicimage, #previous1, #previous2, #previous3, #nextone {width: 100%;}
 .scroller.horizontalList {
 	justify-content:space-between;
 	overflow:auto;
@@ -164,18 +164,18 @@ a {text-decoration: none;}
 {% set v1before = ", body.v1 * #comicimage::before, body.v1 * #previous1::before, body.v1 * #previous2::before, body.v1 * #previous3::before, body.v1 * #nextone::before" %}
 {% set v2before = ", body.v2 * #comicimage::before, body.v2 * #previous1::before, body.v2 * #previous2::before, body.v2 * #previous3::before, body.v2 * #nextone::before" %}
 
-body.v1 * .page::before{{ v1before }} {width: var(--comicWidth);}
-body.v2 * .page::before{{ v2before }} {width: var(--v2comicWidth);}
+body.v1 * .page::before, body.v1 * .comicsegmentimage::before {{ v1before }} {width: var(--comicWidth);}
+body.v2 * .page::before, body.v2 * .comicsegmentimage::before {{ v2before }} {width: var(--v2comicWidth);}
 
-body.v1 * .page, body.v1 * #page-sticker, body.v1 * body.actual * main > div, body.v1 * #comicimage, body.v1 * #previous1, body.v1 * #previous2, body.v1 * #previous3, body.v1 * #nextone {
+body.v1 * .page,body.v1 * .comicsegmentimage, body.v1 * #page-sticker, body.v1 * body.actual * main > div, body.v1 * #comicimage, body.v1 * #previous1, body.v1 * #previous2, body.v1 * #previous3, body.v1 * #nextone {
   aspect-ratio: 4/7;
   max-width: var(--comicWidth);
 }
-body.v2 * .page, body.v2 * #page-sticker, body.v2 * body.actual * main > div, body.v2 * #comicimage, body.v2 * #previous1, body.v2 * #previous2, body.v2 * #previous3, body.v2 * #nextone {
+body.v2 * .page, body.v2 * .comicsegmentimage, body.v2 * #page-sticker, body.v2 * body.actual * main > div, body.v2 * #comicimage, body.v2 * #previous1, body.v2 * #previous2, body.v2 * #previous3, body.v2 * #nextone {
   aspect-ratio: {{ comicWidth }}/{{ comicHeight }};
   max-width: var(--v2comicWidth);
 }
-.page, body.actual * main > div, #comicimage, #previous1, #previous2, #previous3, #nextone{
+.page, .comicsegmentimage, body.actual * main > div, #comicimage, #previous1, #previous2, #previous3, #nextone{
 	font-size: 0;
 
 	left: 0;
@@ -283,7 +283,7 @@ body.local * .subButton {max-width: unset !important; min-width: max-content !im
 	overflow:hidden;
 }
 .iconBox > span {gap:8px;}
-.iconBox, .iconBox > span, .text-bg, .center, .horizontalList, .page, .banner, h1 span, .cred.plug, .cred.main, #comicimage, #previous1, #previous2, #previous3, #nextone, .textbackground {
+.iconBox, .iconBox > span, .text-bg, .center, .horizontalList, .page, .comicsegmentimage, .banner, h1 span, .cred.plug, .cred.main, #comicimage, #previous1, #previous2, #previous3, #nextone, .textbackground {
 	align-self:center;
 	justify-content:center;
 }
