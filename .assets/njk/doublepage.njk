@@ -15,12 +15,12 @@ body.double * #comic-viewport {
   cursor: grab;
 }
 
-body.double * #rightpage {
+body.double * #rightpage, body.double * .comicsegments .segmentcontainer:last-of-type img {
    display: initial;
    animation: spreadintro 1.7s ease-in-out;
 }
 
-body.double * #comic-rail > a {display: initial;}
+body.double * #comic-rail > a, .segmentcontainer {display: initial;}
 body.double * #comic-viewport.active {cursor: grabbing;}
 /*no order*/
 #comic-viewport {
@@ -43,7 +43,7 @@ body.v1 * #comic-rail > a {
   max-width: var(--v1comicWidth);
   aspect-ratio: 4/7;
 }
-#comic-rail > a {
+#comic-rail > a, #comic-rail > * > .segmentcontainer {
   flex: none;
   max-width: var(--v2comicWidth);
   aspect-ratio: {{ comicWidth }}/{{ comicHeight }};
@@ -65,7 +65,7 @@ body.v1 * #comic-rail > a {
   -ms-user-select: none;
 
 }
-#comic-rail > a:last-child::before {
+#comic-rail > a:last-child::before, .comicsegments > :last-child::before {
   content: "";
   height: 100%;
   backdrop-filter: blur(10px);
@@ -83,5 +83,6 @@ body.v1 * #comic-rail > a {
 }
 @keyframes spreadintro {0% {margin-left: -20%; opacity: 0;} 50% {margin-left: -20%;} 80% {opacity: 0;} 100% {margin: unset;} }
 @keyframes gmOpacity {0% {opacity: 0;} 80% {opacity: 0;} }
+/* TODO: add .comicsegmentimage with every styling entry that has .page in it */
 
 /*=============Double Page stuff END ===================*/
